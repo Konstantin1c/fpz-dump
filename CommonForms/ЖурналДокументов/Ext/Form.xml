@@ -1,0 +1,899 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Журнал документов</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<SaveDataInSettings>UseList</SaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<Customizable>false</Customizable>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<CommandSet>
+		<ExcludedCommand>Post</ExcludedCommand>
+		<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+		<ExcludedCommand>UndoPosting</ExcludedCommand>
+	</CommandSet>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаВыбрать" id="127">
+				<Type>CommandBarButton</Type>
+				<Visible>false</Visible>
+				<CommandName>56:8969c93a-23e5-4bef-941d-aaef315858d2</CommandName>
+				<ExtendedTooltip name="ФормаВыбратьРасширеннаяПодсказка" id="128"/>
+			</Button>
+			<Button name="ФормаОтчетДвиженияДокументаДвиженияДокумента" id="133">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<DataPath>~Items.ТабличноеПолеСписокДокументов.CurrentData.Ref</DataPath>
+				<ExtendedTooltip name="ФормаОтчетДвиженияДокументаДвиженияДокументаРасширеннаяПодсказка" id="134"/>
+			</Button>
+			<Button name="ФормаОбщаяКомандаДокументСтруктураПодчиненности" id="125">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<DataPath>~Items.ТабличноеПолеСписокДокументов.CurrentData.Ref</DataPath>
+				<ExtendedTooltip name="ФормаОбщаяКомандаДокументСтруктураПодчиненностиРасширеннаяПодсказка" id="126"/>
+			</Button>
+			<Button name="ФормаЗакрыть" id="73">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.StandardCommand.Close</CommandName>
+				<ExtendedTooltip name="ФормаЗакрытьРасширеннаяПодсказка" id="74"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="ExternalEvent">ВнешнееСобытие</Event>
+		<Event name="OnLoadDataFromSettingsAtServer">ПриЗагрузкеДанныхИзНастроекНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeLoadDataFromSettingsAtServer">ПередЗагрузкойДанныхИзНастроекНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаФильтры" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр отбора документов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаФильтрыРасширеннаяПодсказка" id="18"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="71">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="72"/>
+					<ChildItems>
+						<UsualGroup name="Группа2" id="31">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="32"/>
+							<ChildItems>
+								<InputField name="ПолеВводаТипДокумента" id="19">
+									<DataPath>ПолеВводаТипДокумента</DataPath>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<HorizontalStretch>true</HorizontalStretch>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+									<OpenButton>false</OpenButton>
+									<CreateButton>false</CreateButton>
+									<ChooseType>false</ChooseType>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выберите тип документа</v8:content>
+										</v8:item>
+									</InputHint>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="ПолеВводаТипДокументаКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ПолеВводаТипДокументаРасширеннаяПодсказка" id="21"/>
+									<Events>
+										<Event name="OnChange">ПолеВводаТипДокументаПриИзменении</Event>
+										<Event name="AutoComplete">ПолеВводаТипДокументаАвтоПодбор</Event>
+										<Event name="ChoiceProcessing">ПолеВводаТипДокументаОбработкаВыбора</Event>
+									</Events>
+								</InputField>
+								<InputField name="ДопОтборФирма" id="22">
+									<DataPath>ДопОтборФирма</DataPath>
+									<SkipOnInput>true</SkipOnInput>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<HorizontalStretch>true</HorizontalStretch>
+									<ClearButton>true</ClearButton>
+									<QuickChoice>true</QuickChoice>
+									<ChooseType>false</ChooseType>
+									<ContextMenu name="ДопОтборФирмаКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="ДопОтборФирмаРасширеннаяПодсказка" id="24"/>
+									<Events>
+										<Event name="OnChange">ДопОтборФирмаПриИзменении</Event>
+										<Event name="StartChoice">ДопОтборФирмаНачалоВыбора</Event>
+										<Event name="ChoiceProcessing">ДопОтборФирмаОбработкаВыбора</Event>
+									</Events>
+								</InputField>
+								<UsualGroup name="Группа4" id="115">
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<HorizontalSpacing>Half</HorizontalSpacing>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="116"/>
+									<ChildItems>
+										<Button name="КнопкаПоТекущемуПользователюНажатие" id="49">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.КнопкаПоТекущемуПользователюНажатие</CommandName>
+											<ExtendedTooltip name="КнопкаПоТекущемуПользователюНажатиеРасширеннаяПодсказка" id="50"/>
+										</Button>
+										<CheckBoxField name="флДопОтборАвтор" id="28">
+											<DataPath>флДопОтборАвтор</DataPath>
+											<SkipOnInput>true</SkipOnInput>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="флДопОтборАвторКонтекстноеМеню" id="29"/>
+											<ExtendedTooltip name="флДопОтборАвторРасширеннаяПодсказка" id="30"/>
+											<Events>
+												<Event name="OnChange">флДопОтборАвторПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="ДопОтборАвтор" id="25">
+											<DataPath>ДопОтборАвтор</DataPath>
+											<SkipOnInput>true</SkipOnInput>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ClearButton>true</ClearButton>
+											<ContextMenu name="ДопОтборАвторКонтекстноеМеню" id="26"/>
+											<ExtendedTooltip name="ДопОтборАвторРасширеннаяПодсказка" id="27"/>
+											<Events>
+												<Event name="OnChange">ДопОтборАвторПриИзменении</Event>
+												<Event name="Clearing">ДопОтборАвторОчистка</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа5" id="117">
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="118"/>
+							<ChildItems>
+								<InputField name="ПоискПоНомеру" id="135">
+									<DataPath>ПоискПоНомеру</DataPath>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ClearButton>true</ClearButton>
+									<ContextMenu name="ПоискПоНомеруКонтекстноеМеню" id="136"/>
+									<ExtendedTooltip name="ПоискПоНомеруРасширеннаяПодсказка" id="137"/>
+									<Events>
+										<Event name="OnChange">ПоискПоНомеруПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="138">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="139"/>
+		</UsualGroup>
+		<Table name="ТабличноеПолеСписокДокументов" id="56">
+			<Representation>List</Representation>
+			<DefaultItem>true</DefaultItem>
+			<HorizontalLines>false</HorizontalLines>
+			<VerticalLines>false</VerticalLines>
+			<InitialListView>Beginning</InitialListView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>ТабличноеПолеСписокДокументов</DataPath>
+			<RowPictureDataPath>ТабличноеПолеСписокДокументов.ИндексКартинки</RowPictureDataPath>
+			<TextColor>#29476B</TextColor>
+			<BackColor>#F0F0F0</BackColor>
+			<BorderColor>style:BorderColor</BorderColor>
+			<TitleTextColor>#DBE5F1</TitleTextColor>
+			<CommandSet>
+				<ExcludedCommand>Post</ExcludedCommand>
+				<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+				<ExcludedCommand>UndoPosting</ExcludedCommand>
+			</CommandSet>
+			<SearchStringLocation>None</SearchStringLocation>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>true</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="ТабличноеПолеСписокДокументовКонтекстноеМеню" id="57"/>
+			<AutoCommandBar name="ТабличноеПолеСписокДокументовКоманднаяПанель" id="58">
+				<ChildItems>
+					<ButtonGroup name="ГруппаОсновныхКоманд" id="89">
+						<EnableContentChange>true</EnableContentChange>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа основных команд</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа основных команд</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГруппаОсновныхКомандРасширеннаяПодсказка" id="90"/>
+						<ChildItems>
+							<Button name="ТабличноеПолеСписокДокументовСоздать" id="85">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.Create</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовСоздатьРасширеннаяПодсказка" id="86"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовСкопировать" id="87">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.Copy</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовСкопироватьРасширеннаяПодсказка" id="88"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовИзменить" id="93">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.Change</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовИзменитьРасширеннаяПодсказка" id="94"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовУстановитьИнтервал" id="97">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.SetDateInterval</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовУстановитьИнтервалРасширеннаяПодсказка" id="98"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовНайти" id="99">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.Find</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовНайтиРасширеннаяПодсказка" id="100"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовОтменитьПоиск" id="101">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.CancelSearch</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовОтменитьПоискРасширеннаяПодсказка" id="102"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовНастройкаСписка" id="107">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.ListSettings</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовНастройкаСпискаРасширеннаяПодсказка" id="108"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовОтборПоТекущемуЗначению" id="111">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ОтборПоТекущемуЗначению</CommandName>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовОтборПоТекущемуЗначениюРасширеннаяПодсказка" id="112"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовУдалитьПользовательскиеОтборы" id="113">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.УдалитьПользовательскиеОтборы</CommandName>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовУдалитьПользовательскиеОтборыРасширеннаяПодсказка" id="114"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовОбновить" id="105">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.Refresh</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовОбновитьРасширеннаяПодсказка" id="106"/>
+							</Button>
+							<Button name="ТабличноеПолеСписокДокументовВывестиСписок" id="109">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.OutputList</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовВывестиСписокРасширеннаяПодсказка" id="110"/>
+							</Button>
+							<Button name="ФормаРегистрСведенийЖурналРегистрацииДокументЖурналРегистрации" id="131">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<DataPath>~Items.ТабличноеПолеСписокДокументов.CurrentData.Ref</DataPath>
+								<Picture>
+									<xr:Ref>StdPicture.EventLog</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ФормаРегистрСведенийЖурналРегистрацииДокументЖурналРегистрацииРасширеннаяПодсказка" id="132"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="АдминистративныеФункции" id="75">
+						<UserVisible>
+							<xr:Common>true</xr:Common>
+							<xr:Value name="17e39240-deb7-45bd-b92a-3c72d1dd818b">false</xr:Value>
+						</UserVisible>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Административные функции</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Административные функции</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="АдминистративныеФункцииРасширеннаяПодсказка" id="76"/>
+						<ChildItems>
+							<Button name="ТабличноеПолеСписокДокументовУдалить" id="123">
+								<Type>CommandBarButton</Type>
+								<UserVisible>
+									<xr:Common>true</xr:Common>
+									<xr:Value name="17e39240-deb7-45bd-b92a-3c72d1dd818b">false</xr:Value>
+								</UserVisible>
+								<CommandName>Form.Item.ТабличноеПолеСписокДокументов.StandardCommand.Delete</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ТабличноеПолеСписокДокументовУдалитьРасширеннаяПодсказка" id="124"/>
+							</Button>
+							<Popup name="ПодменюАдминистратора" id="79">
+								<UserVisible>
+									<xr:Common>true</xr:Common>
+									<xr:Value name="17e39240-deb7-45bd-b92a-3c72d1dd818b">false</xr:Value>
+								</UserVisible>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Перейти</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Подменю администратора</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="ПодменюАдминистратораРасширеннаяПодсказка" id="80"/>
+								<ChildItems>
+									<Button name="ФормаОтчетДвиженияДокументаНапечататьДвижения" id="129">
+										<Type>CommandBarButton</Type>
+										<Representation>PictureAndText</Representation>
+										<CommandName>0</CommandName>
+										<DataPath>~Items.ТабличноеПолеСписокДокументов.CurrentData.Ref</DataPath>
+										<Picture>
+											<xr:Ref>StdPicture.Report</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ExtendedTooltip name="ФормаОтчетДвиженияДокументаНапечататьДвиженияРасширеннаяПодсказка" id="130"/>
+									</Button>
+									<Button name="ТабличноеПолеСписокДокументовКорректировкаРегистров" id="83">
+										<Type>CommandBarButton</Type>
+										<UserVisible>
+											<xr:Common>true</xr:Common>
+											<xr:Value name="17e39240-deb7-45bd-b92a-3c72d1dd818b">false</xr:Value>
+										</UserVisible>
+										<Representation>PictureAndText</Representation>
+										<CommandName>Form.Command.КорректировкаРегистров</CommandName>
+										<Picture>
+											<xr:Ref>StdPicture.Report</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="ТабличноеПолеСписокДокументовКорректировкаРегистровРасширеннаяПодсказка" id="84"/>
+									</Button>
+								</ChildItems>
+							</Popup>
+						</ChildItems>
+					</ButtonGroup>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТабличноеПолеСписокДокументовРасширеннаяПодсказка" id="59"/>
+			<SearchStringAddition name="ТабличноеПолеСписокДокументовСтрокаПоиска" id="60">
+				<AdditionSource>
+					<Item>ТабличноеПолеСписокДокументов</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабличноеПолеСписокДокументовСтрокаПоискаКонтекстноеМеню" id="61"/>
+				<ExtendedTooltip name="ТабличноеПолеСписокДокументовСтрокаПоискаРасширеннаяПодсказка" id="62"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТабличноеПолеСписокДокументовСостояниеПросмотра" id="63">
+				<AdditionSource>
+					<Item>ТабличноеПолеСписокДокументов</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабличноеПолеСписокДокументовСостояниеПросмотраКонтекстноеМеню" id="64"/>
+				<ExtendedTooltip name="ТабличноеПолеСписокДокументовСостояниеПросмотраРасширеннаяПодсказка" id="65"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТабличноеПолеСписокДокументовУправлениеПоиском" id="66">
+				<AdditionSource>
+					<Item>ТабличноеПолеСписокДокументов</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТабличноеПолеСписокДокументовУправлениеПоискомКонтекстноеМеню" id="67"/>
+				<ExtendedTooltip name="ТабличноеПолеСписокДокументовУправлениеПоискомРасширеннаяПодсказка" id="68"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnLoadUserSettingsAtServer">ТабличноеПолеСписокДокументовПриЗагрузкеПользовательскихНастроекНаСервере</Event>
+				<Event name="OnActivateRow">ТабличноеПолеСписокДокументовПриАктивизацииСтроки</Event>
+				<Event name="OnActivateField">ТабличноеПолеСписокДокументовПриАктивизацииПоля</Event>
+				<Event name="OnGetDataAtServer">ТабличноеПолеСписокДокументовПриПолученииДанныхНаСервере</Event>
+				<Event name="OnSaveUserSettingsAtServer">ТабличноеПолеСписокДокументовПриСохраненииПользовательскихНастроекНаСервере</Event>
+				<Event name="BeforeLoadUserSettingsAtServer">ТабличноеПолеСписокДокументовПередЗагрузкойПользовательскихНастроекНаСервере</Event>
+				<Event name="OnUpdateUserSettingSetAtServer">ТабличноеПолеСписокДокументовПриОбновленииСоставаПользовательскихНастроекНаСервере</Event>
+				<Event name="OnChange">ТабличноеПолеСписокДокументовПриИзменении</Event>
+			</Events>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТабличноеПолеСписокДокументов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Табличное поле список документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>~ТабличноеПолеСписокДокументов.Ref</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ВЫБОР
+		КОГДА мДокумент.ПометкаУдаления
+			ТОГДА 1
+		КОГДА мДокумент.Проведен
+				И мДокумент.ПометкаУдаления
+			ТОГДА 7
+		КОГДА мДокумент.Проведен
+			ТОГДА 0
+		ИНАЧЕ 2
+	КОНЕЦ КАК ИндексКартинки,
+	мДокумент.Номер КАК Номер,
+	мДокумент.Дата КАК Дата,
+	мДокумент.Автор КАК Автор,
+	мДокумент.Ссылка КАК Ссылка,
+	мДокумент.Фирма КАК Фирма,
+	мДокумент.СписыватьСоСклада КАК СписыватьСоСклада,
+	мДокумент.Представление КАК Представление
+ИЗ
+	Документ.РасходнаяНакладная КАК мДокумент</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Описание</dcssch:dataPath>
+					<dcssch:field>Описание</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Фирма</dcssch:dataPath>
+					<dcssch:field>Фирма</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Клиент</dcssch:dataPath>
+					<dcssch:field>Клиент</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СписыватьСоСклада</dcssch:dataPath>
+					<dcssch:field>СписыватьСоСклада</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СуммаДокумента</dcssch:dataPath>
+					<dcssch:field>СуммаДокумента</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИндексКартинки</dcssch:dataPath>
+					<dcssch:field>ИндексКартинки</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Индекс картинки</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Состав</dcssch:dataPath>
+					<dcssch:field>Состав</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Автор</dcssch:dataPath>
+					<dcssch:field>Автор</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<MainTable>Document.РасходнаяНакладная</MainTable>
+				<AutoSaveUserSettings>false</AutoSaveUserSettings>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>df29a697-2446-401f-9ab1-d9424e93742b</dcsset:userSettingID>
+						<dcsset:userSettingPresentation xsi:type="xs:string">Отбор</dcsset:userSettingPresentation>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:field>Дата</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:field>Номер</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>5199a624-08d1-4005-8be4-24bde11c27f3</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ПолеВводаТипДокумента" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПраваДокументов</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+			<Save>
+				<Field>ПолеВводаТипДокумента</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ДопОтборФирма" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Филиал</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Save>
+				<Field>ДопОтборФирма</Field>
+			</Save>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Фирмы</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="флДопОтборАвтор" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Автор</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>флДопОтборАвтор</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ДопОтборАвтор" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доп отбор автор</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+			</Type>
+			<Save>
+				<Field>ДопОтборАвтор</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПолеВводаЗначениеДляПоиска" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск по документу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DocumentRef</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="НастройкаПериода" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка периода</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>НастройкаПериода</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="НачальныйОтборПриОткрытии" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Начальный отбор при открытии</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ПоискПоНомеру" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск по номеру</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекПользователь" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тек пользователь</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекФилиал" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тек филиал</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Фирмы</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="сткСписокПолей" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стк список полей</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="сткСписокОтборов" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стк список отборов</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ПрограммныйОтборУстановлен" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Программный отбор установлен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КнопкаПоТекущемуПользователюНажатие" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить фильтр по текущему пользователю.</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить фильтр по текущему пользователю.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.User</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КнопкаПоТекущемуПользователюНажатие</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КорректировкаРегистров" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Корректировка регистров</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Корректировка регистров</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="17e39240-deb7-45bd-b92a-3c72d1dd818b">false</xr:Value>
+			</Use>
+			<Action>КорректировкаРегистров</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОтборПоТекущемуЗначению" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по текущему значению</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по текущему значению</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.FilterByCurrentValue</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОтборПоТекущемуЗначению</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УдалитьПользовательскиеОтборы" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить пользовательские отборы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить пользовательские отборы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ClearFilter</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>УдалитьПользовательскиеОтборы</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="СписокТипов">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ТипДокумента">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>
