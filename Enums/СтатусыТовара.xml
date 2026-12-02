@@ -1,0 +1,657 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="2c4a74c2-571e-41bb-a294-f0cb183e80a3">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыТовара" category="Ref">
+				<xr:TypeId>8448b609-e05d-4575-a854-50bc67f16c41</xr:TypeId>
+				<xr:ValueId>fbfee802-b237-4954-a9d1-91242eb51ef1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыТовара" category="Manager">
+				<xr:TypeId>5bb39cc6-e095-4e03-a828-555549e2082a</xr:TypeId>
+				<xr:ValueId>8091480a-2e49-41ab-ba4f-f21b39c1c674</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыТовара" category="List">
+				<xr:TypeId>ca9565fa-2d5c-4158-8d4d-4344db7fdbf5</xr:TypeId>
+				<xr:ValueId>f15b25b4-762e-4f15-ab6d-035ac7eb679a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СтатусыТовара</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы Товара</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<StandardAttributes>
+				<xr:StandardAttribute name="Order">
+					<xr:LinkByType/>
+					<xr:FillChecking>DontCheck</xr:FillChecking>
+					<xr:MultiLine>false</xr:MultiLine>
+					<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+					<xr:CreateOnInput>Auto</xr:CreateOnInput>
+					<xr:TypeReductionMode>TransformValues</xr:TypeReductionMode>
+					<xr:MaxValue xsi:nil="true"/>
+					<xr:ToolTip/>
+					<xr:ExtendedEdit>false</xr:ExtendedEdit>
+					<xr:Format/>
+					<xr:ChoiceForm/>
+					<xr:QuickChoice>Auto</xr:QuickChoice>
+					<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+					<xr:EditFormat/>
+					<xr:PasswordMode>false</xr:PasswordMode>
+					<xr:DataHistory>Use</xr:DataHistory>
+					<xr:MarkNegatives>false</xr:MarkNegatives>
+					<xr:MinValue xsi:nil="true"/>
+					<xr:Synonym/>
+					<xr:Comment/>
+					<xr:FullTextSearch>Use</xr:FullTextSearch>
+					<xr:ChoiceParameterLinks/>
+					<xr:FillValue xsi:nil="true"/>
+					<xr:Mask/>
+					<xr:ChoiceParameters/>
+				</xr:StandardAttribute>
+				<xr:StandardAttribute name="Ref">
+					<xr:LinkByType/>
+					<xr:FillChecking>DontCheck</xr:FillChecking>
+					<xr:MultiLine>false</xr:MultiLine>
+					<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+					<xr:CreateOnInput>Auto</xr:CreateOnInput>
+					<xr:TypeReductionMode>TransformValues</xr:TypeReductionMode>
+					<xr:MaxValue xsi:nil="true"/>
+					<xr:ToolTip/>
+					<xr:ExtendedEdit>false</xr:ExtendedEdit>
+					<xr:Format/>
+					<xr:ChoiceForm/>
+					<xr:QuickChoice>Auto</xr:QuickChoice>
+					<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+					<xr:EditFormat/>
+					<xr:PasswordMode>false</xr:PasswordMode>
+					<xr:DataHistory>Use</xr:DataHistory>
+					<xr:MarkNegatives>false</xr:MarkNegatives>
+					<xr:MinValue xsi:nil="true"/>
+					<xr:Synonym/>
+					<xr:Comment/>
+					<xr:FullTextSearch>Use</xr:FullTextSearch>
+					<xr:ChoiceParameterLinks/>
+					<xr:FillValue xsi:nil="true"/>
+					<xr:Mask/>
+					<xr:ChoiceParameters/>
+				</xr:StandardAttribute>
+			</StandardAttributes>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="b9aba486-410e-4505-ac89-386e80fe06fb">
+				<Properties>
+					<Name>Новый</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Новый</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="07cfb2bd-26e7-4400-8e55-f5398978abf7">
+				<Properties>
+					<Name>НовыйАсс</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Новый Ассортиментный</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7b1d6f18-7bc3-443d-82b7-9aee994a5553">
+				<Properties>
+					<Name>Ходовой</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ходовой товар</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Ходовой товар</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1dbd48fd-4324-476c-889c-c7a5aed75208">
+				<Properties>
+					<Name>Средний</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Средняя скорость продаж</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Средняя скорость продаж</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="522ef927-c035-4727-bf3f-34b3096c4342">
+				<Properties>
+					<Name>Ассортимент</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ассортиментный товар</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Ассортиментный товар</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="22f86eb4-9e25-4c36-9eb5-288f7b38b37d">
+				<Properties>
+					<Name>Заказ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товар под заказ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1329c37d-4f35-41bd-bd63-19cfb8c67277">
+				<Properties>
+					<Name>СуперЭксклюзив</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Супер Эксклюзив</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="4ed36e14-a342-4417-b780-694b5e93e9c5">
+				<Properties>
+					<Name>Эксклюзив</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Эксклюзив</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="529c9e61-4669-4638-a2c5-b5ec529b5c2a">
+				<Properties>
+					<Name>Продать</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Продать в первую очередь</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3794728c-2024-4b23-ba92-c8429cec98cd">
+				<Properties>
+					<Name>Пусто</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пусто</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="56d55470-28ef-4401-bdf7-3d481b4b741b">
+				<Properties>
+					<Name>Акция</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товар под акцию</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Товар под акцию</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="41a2fd6c-4766-42c4-bb9f-b5a988e5bb7a">
+				<Properties>
+					<Name>НеПродовать</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не продавать</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="05b15fa8-be3e-4369-8066-e37a7a479d9c">
+				<Properties>
+					<Name>СнятСПроизводства</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не производится</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0be7936a-693b-48ab-afd4-be6e84b1519f">
+				<Properties>
+					<Name>Устаревший</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Распродать под 0</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8ec3bac5-30bf-482d-ac1e-6f7722f9f4b3">
+				<Properties>
+					<Name>Маячок</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маячок</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b7f99e8b-1993-4184-8510-30bd6258e08c">
+				<Properties>
+					<Name>ТоварБезПродаж</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товар без продаж</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9a94f9a6-b983-495b-9240-1201dc7a12fe">
+				<Properties>
+					<Name>АкцияРРЦ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Акция РРЦ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Псевдо акция (необходима для прекрытия перед Вэндорами)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="015a0559-4913-42c2-aafa-0bcd467c0759">
+				<Properties>
+					<Name>Базовый</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>A класс</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Базовый</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d82f6432-01b1-4632-8871-25822f559b2c">
+				<Properties>
+					<Name>Дополнительный</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>B класс</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Дополнительный</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="612d690a-3905-4d81-b105-f0a998989ba2">
+				<Properties>
+					<Name>Премиум</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Премиум</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Премиум</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ce8c639f-7216-4a4d-aaca-d0b6f797131c">
+				<Properties>
+					<Name>ГотовитсяКПроизводству</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Готовится к производству</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Готовится к производству</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="10b0ae43-6109-433f-8887-404d472dc16f">
+				<Properties>
+					<Name>НеПокупаем</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не покупаем</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c01f9e8a-e70d-4cfe-a5d2-141f9fcd1780">
+				<Properties>
+					<Name>Производится</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Производится</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="594e27b3-6f80-47f8-b1b8-edfd0145b0fa">
+				<Properties>
+					<Name>БонусАбсолютный</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бонус абсолютный</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Статус бонуса в виде абсолютного значения</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="206466aa-9a12-47e7-b492-a0dd485de636">
+				<Properties>
+					<Name>БонусПроцентный</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бонус процентный</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Статус бонуса в виде процента от назначаемой цены</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1c2dce62-051a-4f67-b22f-81bf32ef566e">
+				<Properties>
+					<Name>СоблюдатьРРЦ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Соблюдать РРЦ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Соблюдать РРЦ (Использование РРЦ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d107e7e1-d0fd-4f02-ba3b-0e4663431f81">
+				<Properties>
+					<Name>НеСоблюдатьРРЦ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не соблюдать РРЦ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Не соблюдать РРЦ (Использование РРЦ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f312996a-4c6d-4925-8b79-f52c4150bc1d">
+				<Properties>
+					<Name>НеПроизводитсяПокупаем</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не произв. покупаем</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b0722821-52df-470a-9ad7-0b66c75e7a07">
+				<Properties>
+					<Name>Хит</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Хит</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Хит</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="54cd7230-7e26-46d7-b244-7976d1b5beab">
+				<Properties>
+					<Name>Вендорский</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вендорский</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Товарная мотивация</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1371b157-fbe0-4dcb-a9dd-516f20713e58">
+				<Properties>
+					<Name>Высокомаржинальный</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Высокомаржинальный</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Товарная мотивация</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5295abc6-0b93-444d-8ca0-50160d2515ac">
+				<Properties>
+					<Name>Лежак</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Лежак</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Товарная мотивация</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="829f05d7-5c0c-4cf9-80c4-436766d2c22d">
+				<Properties>
+					<Name>Низкооборачиваемый</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Низкооборачиваемый</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Товарная мотивация</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="eea260ee-05f2-4a6e-a170-97361218c98e">
+				<Properties>
+					<Name>ИнтернетФедеральный</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>D класс</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3d5bed33-355d-446e-9b3c-5e4cb53bad63">
+				<Properties>
+					<Name>ИнтернетРегиональный</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>C класс</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c7abb0dd-f7e0-4447-8996-23760fe87bb3">
+				<Properties>
+					<Name>НеПокупаемСРынка</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Только с МРЦ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f041f9e0-a32e-40d3-8d88-66af0595d948">
+				<Properties>
+					<Name>ПодъемЦены</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подъем цены</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="768baaa5-e065-415a-b85b-03dbd2a85413">
+				<Properties>
+					<Name>Предзаказ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Только по Предзаказу</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1b9750eb-7354-4d76-99c6-53ba7d5260c6">
+				<Properties>
+					<Name>ЭффективнаяПозиция</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Эффективная позиция</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b04edf0b-0c95-46df-9d58-655459dde476">
+				<Properties>
+					<Name>ПринудительноеСнижениеЦены</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принудительное снижение цены</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВидСтатуса - 10, СтатусЦенообразования</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="981415a0-a291-459b-a752-f028c136a030">
+				<Properties>
+					<Name>ПринудительноеПоднятиеДоРыночнойЦены</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принудительное поднятие до рыночной цены</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВидСтатуса - 10, СтатусЦенообразования</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8415338c-cbab-4390-93df-b712d0fd66cd">
+				<Properties>
+					<Name>ФедАссортимент</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Фед. ассортимент</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Стадия для авторизации (ССЦ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fb21d4dc-200e-428c-bd8f-64fac5160c4f">
+				<Properties>
+					<Name>Наполняем</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наполняем</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Первая стадия (ССЦ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="398e4c86-b05c-49f0-912f-3feb66f93467">
+				<Properties>
+					<Name>Поддерживаем</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поддерживаем</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Вторая стадия (ССЦ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="04321017-ecc2-4383-bb09-bd6ed4cb350e">
+				<Properties>
+					<Name>ПодЗаказ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Под заказ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Третья стадия (ССЦ)</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="092caced-7f60-43d9-94d7-8b6205619042">
+				<Properties>
+					<Name>Обнуление</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обнуление</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Конец сервисного жизненного цикла</Comment>
+				</Properties>
+			</EnumValue>
+			<Form>ФормаВыбораСписка</Form>
+			<Form>ОтображениеСтатуса</Form>
+			<Template>Статусы</Template>
+			<Template>МакетФедеральныеСтатусы</Template>
+			<Template>МакетСтатусыЖизненногоЦикла</Template>
+			<Template>МакетВидАссортимента</Template>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
